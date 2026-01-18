@@ -1,5 +1,4 @@
 <h1 align="center">Hello👋, I'm Heet Ladani</h1>
-<h3 align="center">A passionate software developer and backend developer </h3>
 
 
 
@@ -31,9 +30,6 @@
 
 ![Heet's GitHub stats](https://github-readme-stats.vercel.app/api?username=Heet0001&count_private=true&include_all_commits=true&hide_border=true&show_icons=true&title_color=ffffff&text_color=c9cacc&icon_color=58a6ff&bg_color=161b22)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs?username=Heet0001&show_icons=true&theme=dark&locale=en&layout=compact&hide_border=true&bg_color=161b22)
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Heet0001&theme=dark&hide_border=true&background=161b22)
 
 
 
@@ -48,7 +44,6 @@
 
 [<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>](https://www.linkedin.com/in/heet-ladani/)
 [<img src="https://img.shields.io/badge/LeetCode-000000?style=for-the-badge&logo=LeetCode&logoColor=#d16c06" />](https://leetcode.com/u/heet__001/)
-[<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />](https://www.instagram.com/heet__ladani_01/)
 [<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />](mailto:heetladani11@gmail.com)
 
 ## 🚀 Beyond Coding:
