@@ -1,60 +1,83 @@
-<h1 align="center">Hello👋, I'm Heet Ladani</h1>
+<h1 align="center">Hi 👋, I'm Heet Ladani</h1>
 
+<p align="center">
+  <a href="https://github.com/Heet0001">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=620&lines=Final-year+CSE+student+%40+IIIT+Vadodara;Building+computer-vision+data+tools;Full-stack+%E2%80%A2+Machine+learning+%E2%80%A2+Edge+AI" alt="Typing intro" />
+  </a>
+</p>
 
-
-## 👨‍💻 Who am I?
-
-🎓 I'm a **3rd-year B.Tech student** at [Indian Institute of Information Technology Vadodara International Campus Diu](https://diu.iiitvadodara.ac.in/), pursuing Computer Science Engineering.
-
-💻 Passionate about **full-stack web development** and **software engineering**. I love turning complex problems into elegant solutions through code.
-
-🚀 Currently working on exciting **software projects** that challenge my skills and push me to learn new technologies.
-
-🏓 When I'm not coding, you'll find me playing **table tennis** or exploring new technologies!
-
-## 💻 Tech Stack:
-
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/python-%2314354C.svg?style=for-the-badge&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![bcrypt](https://img.shields.io/badge/bcrypt-%23F7931E.svg?style=for-the-badge&logo=bcrypt&logoColor=white) ![dotenv](https://img.shields.io/badge/dotenv-%23E34F26.svg?style=for-the-badge&logo=dotenv&logoColor=white) ![CORS](https://img.shields.io/badge/CORS-%23000000.svg?style=for-the-badge&logo=cors&logoColor=white)
-
-## 🎯 What I Enjoy Working On:
-
-- **Finance-related projects** with mathematical complexity
-- **Database-driven applications** using MySQL and MongoDB
-- **Full-stack web applications** with modern frameworks
-- **Algorithmic problem solving** and data structures
-- **Software engineering projects** that challenge my skills
-
-## 📊 GitHub Stats:
-
-![](https://komarev.com/ghpvc/?username=Heet0001&color=blue&style=flat-square)
-
-![Heet's GitHub stats](https://github-readme-stats.vercel.app/api?username=Heet0001&count_private=true&include_all_commits=true&hide_border=true&show_icons=true&hide=prs,contribs&title_color=ffffff&text_color=c9cacc&icon_color=58a6ff&bg_color=161b22)
-
-
-
-
-
-## 🌟 Current Focus:
-
-- Working on **software engineering projects**
-- Learning and implementing **modern web development practices**
-- Exploring **design project**
-- Practicing **competitive programming** and **DSA**
-
-## 📧 Connect with me:
-
-[<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>](https://www.linkedin.com/in/heet-ladani/)
-[<img src="https://img.shields.io/badge/LeetCode-000000?style=for-the-badge&logo=LeetCode&logoColor=#d16c06" />](https://leetcode.com/u/heet__001/)
-[<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />](mailto:heetladani11@gmail.com)
-
-## 🚀 Beyond Coding:
-
-When I'm not immersed in code, you'll find me:
-- 🏓 **Playing table tennis** - I love the strategic thinking and quick reflexes it requires
-- 📚 **Learning** - Always exploring new technologies and concepts
-- 🎯 **Problem-solving** - Whether it's coding challenges or real-world puzzles
-
+<p align="center">
+  <a href="https://www.linkedin.com/in/heet-ladani/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://leetcode.com/u/heet__001/"><img src="https://img.shields.io/badge/LeetCode-000000?style=for-the-badge&logo=leetcode&logoColor=FFA116" alt="LeetCode" /></a>
+  <a href="mailto:heetladani11@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
 ---
 
-*Let's connect and build something amazing together! 🚀* 
+## 👨‍💻 About me
+
+- 🎓 Final-year **B.Tech in Computer Science & Engineering** at [IIIT Vadodara – International Campus Diu](https://diu.iiitvadodara.ac.in/) (2023 – 2027)
+- 🚗 Working with an **edge-AI startup** on the tools that build training data for driver-assistance perception models
+- 🧠 Interested in **computer vision**, **deep learning** and the **full-stack systems** that put models to work
+- 🔐 Former **Cybersecurity Intern** at C-DAC Noida (virtual, May – Aug 2025): penetration testing, malware analysis, Wireshark, IDA Pro
+- 🏓 Sports Committee member at college, and a regular at the **table tennis** table
+
+## 🔭 What I'm working on now
+
+- **Data-annotation platform:** a Next.js + FastAPI app where annotators correct YOLO auto-labels on road footage. Images are stored on Cloudflare R2, data in Supabase Postgres.
+- **Review agent:** checks annotated frames with rule checks, a second detector (RT-DETR) and an AI vision check, so reviewers only look at the doubtful ones.
+- **Sign-board classification:** a classification step that sorts detected road signs into classes.
+- **Company website:** a React + TypeScript site whose content is edited through an Express + MongoDB admin panel.
+
+## 🚀 Featured projects
+
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [**Penny Pilot**](https://github.com/Heet0001/Penny-Pilot) | Finance manager for people and small businesses: wallet, transfers, debts, investments, invoices, payroll and inventory. | Node.js, Express, MySQL |
+| [**CAD vs Real Part Check**](https://github.com/Heet0001/VizExpert_Solution) | Finds which parts of a CAD model are present or missing in a real photo, and marks them green or red. | Python, computer vision |
+| [**CNN–Transformer Face Super-Resolution**](https://github.com/Heet0001/CNN_Transformer_for_Face_Super_Resolution) | Restores high-resolution faces from low-resolution images with a hybrid CNN–Transformer model. | Python, deep learning |
+| [**CDNMF Community Detection**](https://github.com/Heet0001/cdnmf-community-detection) | Reproduction of the ICASSP 2024 paper on Cora, Citeseer and PubMed. | Python, PyTorch |
+| [**EEG Brain Aging in ASD**](https://github.com/Heet0001/EEG_Signal_Analysis_to_detect_brain_aging_in_ASD) | EEG signal analysis to detect brain-aging patterns in autism, on the University of Sheffield dataset. | Python, signal processing, ML |
+| [**Deepfake Voice Detection**](https://github.com/Heet0001/ECHELON_MINERS_2K26) | Hackathon project (Echelon 2K26) that detects deepfake voices used to bypass voice authentication. | Python |
+| [**Assembly Learning Tool**](https://github.com/Heet0001/Assembly-Learning-Tool) · [live](https://assembly-learning-tool-iota.vercel.app/) | Interactive platform to write, run and learn assembly language. | React, TypeScript, Tailwind, Flask |
+
+## 🛠️ Tech stack
+
+**Languages:** &nbsp; C · C++ · Python · JavaScript · TypeScript · SQL<br>
+**Web:** &nbsp; React · Next.js · Node.js · Express · FastAPI · Flask · Tailwind CSS<br>
+**AI / ML:** &nbsp; PyTorch · OpenCV · scikit-learn · Ultralytics YOLO · RT-DETR<br>
+**Data & cloud:** &nbsp; MySQL · MongoDB · PostgreSQL · Supabase · Cloudflare R2 · AWS · Azure · Vercel<br>
+**Tools:** &nbsp; Git · GitHub · Linux · pm2 · VS Code
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=c,cpp,py,js,ts,react,nextjs,nodejs,express,fastapi,flask,tailwind,pytorch,opencv,sklearn&perline=15" alt="Skill icons, row 1" /><br>
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,supabase,cloudflare,aws,azure,vercel,git,github,linux,vscode&perline=15" alt="Skill icons, row 2" />
+</p>
+
+## 📊 GitHub stats
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Heet0001&show_icons=true&include_all_commits=true&hide=prs,contribs&hide_border=true&theme=github_dark" />
+    <img height="165" src="https://github-readme-stats.vercel.app/api?username=Heet0001&show_icons=true&include_all_commits=true&hide=prs,contribs&hide_border=true" alt="Heet's GitHub stats" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Heet0001&layout=compact&langs_count=8&hide_border=true&theme=github_dark" />
+    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Heet0001&layout=compact&langs_count=8&hide_border=true" alt="Most used languages" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Heet0001&theme=github-dark-blue&hide_border=true" />
+    <img src="https://streak-stats.demolab.com?user=Heet0001&hide_border=true" alt="GitHub streak" />
+  </picture>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Heet0001&color=58a6ff&style=flat-square&label=Profile+views" alt="Profile views" />
+</p>
+
+---
+
+<p align="center"><i>Open to new opportunities, research and collaboration. Let's build something together! 🚀</i></p>
